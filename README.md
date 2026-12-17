@@ -1,91 +1,93 @@
+**English** · [Français](README.fr.md)
+
 # ⚔️ Dungeon — 2D Survival Scroller
 
-**Jeu de survie et d'évolution en 2D développé intégralement from scratch (Code, Sprites & Sons)**
+**2D survival and progression game built entirely from scratch (code, sprites & sounds)**
 
 ---
 
-## 📖 Vue d'ensemble
+## 📖 Overview
 
-**Dungeon** a une valeur particulière : c'est mon tout premier projet de jeu vidéo entièrement solo, réalisé avant mes études supérieures en informatique. Il témoigne de ma passion originelle pour le développement logiciel et la conception de jeux.
+**Dungeon** is special to me: it is my very first fully solo video game project, made before my higher education in computer science. It reflects my original passion for software development and game design.
 
-Dans ce survival scroller, le joueur doit affronter des hordes de monstres générés aléatoirement pour progresser à travers 30 profondeurs. Le jeu intègre une boucle de gameplay complète : combats, système de progression (RPG), économie et combats de boss.
+In this survival scroller, the player faces hordes of randomly generated monsters to progress through 30 depths. The game has a complete gameplay loop: combat, an RPG progression system, an economy and boss fights.
 
-L'intégralité du projet a été réalisée en autonomie, du moteur de jeu en Python jusqu'aux sprites et bruitages "faits maison".
-
----
-
-## 🖼️ Aperçus
-
-![En plein combat](readme-data/action.png)
-*Affrontement contre les monstres*
-
-![Montée de niveau](readme-data/levelup.png)
-*Choix d'amélioration des statistiques lors d'une montée de niveau*
-
-![Amélioration d'arme](readme-data/forge.png)
-*Utilisation de l'or pour améliorer son équipement entre les niveaux*
-
-![Combat de Boss](readme-data/boss.png)
-*Affrontement contre l'un des boss (tous les 5 niveaux)*
+I made the whole project on my own, from the Python game engine to the homemade sprites and sound effects.
 
 ---
 
-## ✨ Fonctionnalités & Boucle de Gameplay
+## 🖼️ Previews
 
-### 🗡️ Système de Combat & Progression
-- **Génération procédurale** — La profondeur (de 0 à 30) et les statistiques des ennemis sont générés dynamiquement.
-- **Évolution RPG** — Tuer des ennemis rapporte de l'expérience. À chaque niveau (jusqu'au niveau 30 maximum), le joueur choisit d'améliorer son Attaque, sa Santé ou sa Vitesse.
-- **Mécanique de Coup Critique** — Système de dégâts critiques implémenté pour le joueur, mais aussi pour les ennemis et les boss.
-- **Clear to pass** — Tous les monstres d'un niveau doivent être éliminés pour débloquer le suivant.
+![Mid-fight](readme-data/action.png)
+*Fighting monsters*
 
-### 💰 Économie & Équipement
-- **Loot adaptatif** — L'or et l'expérience lâchés par les ennemis s'adaptent à leurs statistiques.
-- **Forge / Améliorations** — Entre les niveaux, le joueur peut dépenser son or pour améliorer son arme (jusqu'à 20 niveaux d'amélioration).
-- **Nouvelles armes** — Battre un boss offre une chance d'obtenir une arme inédite, mais augmente définitivement la difficulté des monstres de base.
+![Level up](readme-data/levelup.png)
+*Choosing a stat upgrade on level up*
 
-### ⚙️ Architecture & Sauvegarde
-- **Système de Checkpoint** — Un boss est présent tous les 5 niveaux. Mourir fait perdre un niveau, mais le joueur ne peut pas régresser en dessous du palier du dernier boss vaincu.
-- **Persistance** — Implémentation d'un système de sauvegarde complet pour conserver sa progression et son équipement.
+![Weapon upgrade](readme-data/forge.png)
+*Spending gold to upgrade equipment between levels*
+
+![Boss fight](readme-data/boss.png)
+*Facing one of the bosses (every 5 levels)*
 
 ---
 
-## 🎮 Installation & Lancement
+## ✨ Features & Gameplay Loop
 
-Le jeu a été développé en Python avec la bibliothèque Pygame.
+### 🗡️ Combat & Progression
+- **Procedural generation** — Depth (0 to 30) and enemy stats are generated dynamically.
+- **RPG progression** — Killing enemies earns experience. At each level up (maximum level 30), the player chooses to upgrade Attack, Health or Speed.
+- **Critical hits** — Critical damage for the player, as well as for enemies and bosses.
+- **Clear to pass** — Every monster in a level must be defeated to unlock the next one.
 
-### Prérequis
+### 💰 Economy & Equipment
+- **Adaptive loot** — The gold and experience dropped by enemies scale with their stats.
+- **Forge / Upgrades** — Between levels, the player can spend gold to upgrade their weapon (up to 20 upgrade levels).
+- **New weapons** — Beating a boss gives a chance to get a brand new weapon, but permanently increases the difficulty of regular monsters.
+
+### ⚙️ Architecture & Saving
+- **Checkpoint system** — There is a boss every 5 levels. Dying costs one level, but the player cannot drop below the tier of the last defeated boss.
+- **Persistence** — A complete save system keeps progress and equipment.
+
+---
+
+## 🎮 Installation & Launch
+
+The game was developed in Python with the Pygame library.
+
+### Requirements
 - **Python 3**
 
-### Commandes (Linux / macOS)
+### Commands (Linux / macOS)
 ```bash
-# 1. Créer un environnement virtuel
+# 1. Create a virtual environment
 python3 -m venv venv
 
-# 2. Activer l'environnement
+# 2. Activate it
 source venv/bin/activate
 
-# 3. Installer les dépendances
+# 3. Install dependencies
 pip install -r requirements.txt
 
-# 4. Lancer le jeu
+# 4. Run the game
 python3 Dungeon.py
 ```
 
-Commandes (Windows)
+### Commands (Windows)
 ```bash
-# 1. Créer un environnement virtuel
+# 1. Create a virtual environment
 python -m venv venv
 
-# 2. Activer l'environnement
+# 2. Activate it
 .\venv\Scripts\activate
 
-# 3. Installer les dépendances
+# 3. Install dependencies
 pip install -r requirements.txt
 
-# 4. Lancer le jeu
+# 4. Run the game
 python Dungeon.py
 ```
 
-## 👥 Auteur
+## 👥 Author
 
 **Auguste Deroubaix** (agtdbx) 🔗 [GitHub](https://github.com/agtdbx)
